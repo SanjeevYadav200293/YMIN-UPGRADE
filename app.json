@@ -1,0 +1,33 @@
+{
+  "id": "34a47570-b8b9-4a97-bfa6-a2a406964444",
+  "name": "YMIN-UPGRADE",
+  "publisher": "YMSLI",
+  "version": "26.4.37194.00001",
+  "application": "26.4.37194.0",
+  "platform": "26.0.38248.0",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 99999
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "15.0",
+  "target": "Cloud",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
